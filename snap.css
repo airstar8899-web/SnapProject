@@ -1,0 +1,120 @@
+/* General */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background: #fff;
+}
+
+.parentBox {
+  width: 90%;
+  margin: auto;
+}
+
+/* Header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 0;
+}
+
+.left {
+  display: flex;
+  align-items: center;
+}
+
+.left img {
+  margin-right: 50px;
+}
+
+.left nav a {
+  text-decoration: none;
+  color: gray;
+  margin-right: 30px;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.login {
+  display: flex;
+  align-items: center;
+}
+
+.login a {
+  text-decoration: none;
+  color: gray;
+  margin-right: 25px;
+  font-weight: 600;
+}
+
+.login button {
+  padding: 10px 20px;
+  background: white;
+  border: 1px solid gray;
+  border-radius: 12px;
+  color: gray;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+/* Main Body */
+.main {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  margin-top: 40px;
+}
+
+.text {
+  width: 45%;
+  color: black;
+  margin-top: 120px;
+  /* padding-left: 65px; */
+}
+
+.text h1 {
+  font-size: 70px;
+  line-height: 1;
+  margin-bottom: 40px;
+}
+
+.text p {
+  color: gray;
+  line-height: 1.6;
+  width: 85%;
+  margin-bottom: 40px;
+  font-weight: 500;
+}
+
+.text button {
+  background: black;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  padding: 15px 28px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.image {
+  width: 30%;
+}
+
+.image img {
+  width: 100%;
+  display: flex;
+}
+
+/* Footer */
+footer {
+  margin-top: 150px;
+}
+
+footer img {
+  margin-right: 25px;
+}
